@@ -1,6 +1,6 @@
 # Underwater Acoustic Modem
 
-A two-board (TX/RX) underwater acoustic modem that sends data through water using sound at 20–90 kHz. The repo covers every layer: analog front ends, power amplifier, PCBs, firmware and a desktop test app.
+A two-board (TX/RX) underwater acoustic modem designed to send data through water using sound at 20–90 kHz. The repo covers every layer: analog front ends, power amplifier, PCBs, firmware and a desktop test app.
 
 **Status:** both boards brought up on the bench (power, signal chains, firmware, desktop app). In-water tests next.
 
